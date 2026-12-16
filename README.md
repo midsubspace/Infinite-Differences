@@ -28,9 +28,32 @@ Completely free: no ads, in-app purchases, subscriptions, energy systems or mand
 10. **Collection completion:** When all puzzles in a difficulty are completed, display congratulations and completion statistics, allow switching difficulty, and wait for new puzzles. No automatic recycling of completed puzzles. New puzzles join the available rotation.
 11. **Hybrid content storage:** Bundle 25 puzzles per difficulty (100 total) with initial installation as the release target. Additional free downloadable puzzle packs, automatic checks for new packs, automatic or manual downloads, offline access to downloaded puzzles, download sizes and storage usage. Allow deleting downloaded images without losing completion progress. New content can be released without an app update.
 
-## Planned features (not yet fully specified)
+12. **Zoom:** Pinch only, drag to pan while zoomed, synchronized across both images. Reset zoom and position on finding a difference or starting/skipping to a new puzzle.
+13. **Session restoration:** Independently save current puzzle, found differences, elapsed time, mistakes, hints used, zoom and position per difficulty. Pause timer in background or when not playing.
+14. **Hint appearance:** Pulsing yellow circle over the general area on both images, lasting five seconds or until found. One token per activation.
+15. **Skipped puzzle reset:** Reset discoveries, timer, mistakes and zoom; return to rotation. No hint refunds or completion rewards.
+16. **Completion behavior:** Configurable immediate advance, manual Continue (default), or automatic advance after five seconds. Completion screen includes time, differences, mistakes, hints used, base and bonus rewards, balance, difficulty progress, Continue and main menu.
+17. **Main menu:** Continue last difficulty, four difficulty cards with progress, hint balance, overall completion, lifetime statistics, downloadable packs, settings, about and changelog.
+18. **Gameplay UI:** Only two images and Hint, Skip and Exit buttons. No visible counters, timer, difficulty label, hint balance or progress bar. Track statistics internally.
+19. **Full screen:** Hide iOS status bar during gameplay only.
 
-Synchronized zoom and pan, full-screen mode, themes, statistics, daily challenges, optional iCloud sync and Game Center. Any replay feature must respect the confirmed completed-puzzle rotation and reward rules.
+## Possible future features (tabled, not release requirements)
+
+| Feature | Notes |
+| --- | --- |
+| Themes | Optional interface customization |
+| Daily challenges | Optional featured puzzles |
+| iCloud sync | Cross-device progress |
+| Game Center | Achievements and optional leaderboards |
+| Replay | Must respect completed-puzzle rotation and reward rules |
+| Custom puzzles | Import personal images |
+| Favorites and categories | Optional content organization, without changing random selection |
+| Accessibility enhancements | Contrast, marker visibility and other accommodations |
+| Additional statistics | Beyond confirmed completion and lifetime statistics |
+
+## Content hosting (pending)
+
+Evaluate a separate public content repository with versioned manifests and downloadable packs. Keep bundled puzzles available offline. Hosting choice, licensing, bandwidth and integrity validation remain to be finalized.
 
 ## Development status
 
